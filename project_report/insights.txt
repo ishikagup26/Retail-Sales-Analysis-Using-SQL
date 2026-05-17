@@ -1,0 +1,23 @@
+-- BUSINESS INSIGHTS OF "RETAIL-SALES-SQL-PROJECT"
+
+
+
+
+1. Technology category generated the 
+-highest overall sales revenue
+-indicating strong customer demand for technology products.
+
+2. West region contributed the highest profitability among all regions
+-suggesting better operational and sales performance.
+
+3. Several products consistently generated losses despite regular sales
+-indicating pricing or discount-related inefficiencies.
+
+4. A limited number of customers contributed significantly to total revenue
+-highlighting the importance of customer retention strategies.
+
+5. 'Higher discounts negatively impacted profitability in certain categories and regions
+-COMPANY may stop selling them, reduce discounts, renegotiate supplier costs'
+
+6. Office Supplies category maintained stable sales performance across multiple regions
+- indicating stable customer demand and reliable market presence
